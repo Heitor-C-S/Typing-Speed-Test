@@ -4,7 +4,7 @@ type StatusBarProps = {
   Time: string;
 };
 
-export default function StautsBar({ WPM, Accuracy, Time }: Props) {
+export default function StautsBar({ WPM, Accuracy, Time }: StatusBarProps) {
   return (
     <div className="flex flex-row w-full md:w-min justify-between divide-x divide-neutral-700 ">
       <div className="flex flex-col w-full md:w-auto md:pr-4 md:flex-row gap-2 items-center">
