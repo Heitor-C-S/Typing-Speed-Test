@@ -1,0 +1,16 @@
+services:
+  # Nome do serviço (pode ser qualquer coisa, "app" é um bom padrão genérico)
+  app:
+    # Onde está o Dockerfile? ( . = pasta atual)
+    build: .
+
+    # Nome fixo do container para facilitar a identificação (opcional)
+    container_name: typing-container
+
+    # Mapeamento de Portas: "Externa:Interna"
+    # Acesso em localhost:8080 -> Redireciona para a 80 do Nginx
+    ports:
+      - "8080:80"
+
+    # Se o container cair (erro), ele tenta subir de novo sozinho
+    restart: always
